@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Service</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    margin-bottom:20px;
+    background:#0f172a;
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:12px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.instagram{
+    background:#E1306C;
+}
+
+.telegram{
+    background:#229ED9;
+}
+
+.email{
+    background:#2563eb;
+}
+
+.tiktok{
+    background:#111827;
+}
+
+.discord{
+    background:#5865F2;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+.footer{
+    text-align:center;
+    margin-top:60px;
+    color:#94a3b8;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>Hubungi Admin</h1>
+        <p>
+            Jika mengalami kendala atau membutuhkan bantuan,
+            silakan hubungi admin melalui media berikut.
+        </p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- WHATSAPP -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+
+            <h2>WhatsApp</h2>
+
+            <p>
+                Hubungi admin melalui WhatsApp.
+            </p>
+
+            <a href="https://wa.me/qr/ERMIBKBYJOQ4B1" class="btn whatsapp">
+                Hubungi
+            </a>
+
+        </div>
+
+        <!-- INSTAGRAM -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fab fa-instagram"></i>
+            </div>
+
+            <h2>Instagram</h2>
+
+            <p>
+                Ikuti informasi terbaru melalui Instagram.
+            </p>
+
+            <a href="https://www.instagram.com/muhammad.faisal1729?igsh=MXVqZzFhd2lvYW81dg==" class="btn instagram">
+                Kunjungi
+            </a>
+
+        </div>
+
+        <!-- TELEGRAM -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fab fa-telegram"></i>
+            </div>
+
+            <h2>Telegram</h2>
+
+            <p>
+                Bergabung dengan komunitas Telegram.
+            </p>
+
+            <a href="#" class="btn telegram">
+                Gabung
+            </a>
+
+        </div>
+
+        <!-- EMAIL -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <h2>Email</h2>
+
+            <p>
+                Kirim pertanyaan melalui email.
+            </p>
+
+            <a href="#" class="btn email">
+                Kirim Email
+            </a>
+
+        </div>
+
+        <!-- TIKTOK -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fab fa-tiktok"></i>
+            </div>
+
+            <h2>TikTok</h2>
+
+            <p>
+                Ikuti konten edukasi terbaru.
+            </p>
+
+            <a href="#" class="btn tiktok">
+                Follow
+            </a>
+
+        </div>
+
+        <!-- DISCORD -->
+
+        <div class="card">
+
+            <div class="icon">
+                <i class="fab fa-discord"></i>
+            </div>
+
+            <h2>Discord</h2>
+
+            <p>
+                Diskusi dan tanya jawab bersama komunitas.
+            </p>
+
+            <a href="#" class="btn discord">
+                Join Server
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © ICAL MATH 2026 
+    </div>
+
+</div>
+
+</body>
+</html>

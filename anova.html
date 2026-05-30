@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOVA (Analysis of Variance)</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    padding:25px;
+    overflow-y:auto;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.active{
+    background:#2563eb;
+    color:white !important;
+}
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    padding:40px;
+    border-radius:25px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.section{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#dbeafe;
+    line-height:1.8;
+}
+
+.info-box{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+.formula{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    font-size:22px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.example{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    margin-top:15px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+hr{
+    border:1px solid #475569;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100px;
+}
+
+.content{
+    margin-left:100px;
+}
+
+.logo{
+    font-size:18px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">Ical Math</div>
+
+    <div class="menu">
+      <a href="sejarah statistika.html">Sejarah Statistika</a>
+      <a href="index.html">Dashboard</a>
+      <a href="metode sampling.html">Distribusi Sampling</a>
+      <a href="pendugaan parameter.html">Pendugaan Parameter</a>
+      <a href="pengujian hipotesis.html">Pengujian Hipotesis</a>
+      <a href="anova.html">Anova</a>
+      <a href="kisi kisi.html">Kisi Kisi 2EB12-2EB14</a>
+    </div>
+
+</div>
+
+<div class="content">
+
+    <div class="hero">
+        <h1>ANOVA (Analysis of Variance)</h1>
+        <p>
+            ANOVA adalah metode statistika yang digunakan untuk menguji
+            apakah terdapat perbedaan rata-rata yang signifikan antara
+            tiga kelompok atau lebih.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>1. Pengertian ANOVA</h2>
+
+        <p>
+            ANOVA (Analysis of Variance) merupakan teknik statistika
+            inferensial yang digunakan untuk membandingkan rata-rata
+            beberapa kelompok secara bersamaan.
+        </p>
+
+        <div class="info-box">
+            Jika hanya ada dua kelompok biasanya digunakan uji t,
+            sedangkan jika terdapat tiga kelompok atau lebih digunakan ANOVA.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Tujuan ANOVA</h2>
+
+        <div class="info-box">
+            ✔ Membandingkan rata-rata beberapa kelompok.<br>
+            ✔ Mengetahui adanya perbedaan signifikan.<br>
+            ✔ Mengurangi risiko kesalahan akibat banyak uji t.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Hipotesis ANOVA</h2>
+
+        <div class="formula">
+            H₀ : μ₁ = μ₂ = μ₃ = ... = μₖ
+        </div>
+
+        <div class="formula">
+            H₁ : Minimal ada satu rata-rata yang berbeda
+        </div>
+
+        <div class="info-box">
+            H₀ diterima jika seluruh rata-rata kelompok sama.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Jenis-Jenis ANOVA</h2>
+
+        <div class="info-box">
+            <strong>One-Way ANOVA</strong><br>
+            Menggunakan satu faktor atau satu variabel bebas.
+        </div>
+
+        <div class="info-box">
+            <strong>Two-Way ANOVA</strong><br>
+            Menggunakan dua faktor atau dua variabel bebas.
+        </div>
+
+        <div class="info-box">
+            <strong>Repeated Measure ANOVA</strong><br>
+            Digunakan pada pengukuran berulang terhadap objek yang sama.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Asumsi ANOVA</h2>
+
+        <div class="info-box">
+            1. Data berdistribusi normal.<br>
+            2. Varians homogen.<br>
+            3. Sampel independen.<br>
+            4. Data berskala interval atau rasio.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Konsep Variasi dalam ANOVA</h2>
+
+        <p>
+            ANOVA membandingkan dua sumber variasi utama.
+        </p>
+
+        <div class="info-box">
+            <strong>Variasi Antar Kelompok (Between Groups)</strong><br>
+            Variasi yang muncul karena perbedaan antar kelompok.
+        </div>
+
+        <div class="info-box">
+            <strong>Variasi Dalam Kelompok (Within Groups)</strong><br>
+            Variasi yang muncul di dalam masing-masing kelompok.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Statistik Uji F</h2>
+
+        <p>
+            Keputusan dalam ANOVA didasarkan pada nilai F hitung.
+        </p>
+
+        <div class="formula">
+            F = MSB / MSW
+        </div>
+
+        <div class="info-box">
+            MSB = Mean Square Between Groups<br>
+            MSW = Mean Square Within Groups
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>8. Struktur Tabel ANOVA</h2>
+
+        <div class="example">
+
+            <strong>Sumber Variasi | JK | dk | KT | F</strong>
+
+            <hr>
+
+            Antar Kelompok
+
+            <hr>
+
+            Dalam Kelompok
+
+            <hr>
+
+            Total
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>9. Langkah-Langkah Uji ANOVA</h2>
+
+        <div class="info-box">
+            1. Menentukan hipotesis.<br>
+            2. Menentukan taraf signifikansi (α).<br>
+            3. Menghitung F hitung.<br>
+            4. Menentukan F tabel.<br>
+            5. Membandingkan F hitung dan F tabel.<br>
+            6. Menarik kesimpulan.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>10. Contoh Soal One-Way ANOVA</h2>
+
+        <div class="example">
+
+            Nilai Matematika:
+
+            <br><br>
+
+            Kelas A = 70, 75, 80
+
+            <br>
+
+            Kelas B = 85, 90, 88
+
+            <br>
+
+            Kelas C = 60, 65, 68
+
+            <br><br>
+
+            H₀ : μA = μB = μC
+
+            <br>
+
+            H₁ : Minimal ada satu rata-rata berbeda
+
+            <br><br>
+
+            Setelah perhitungan diperoleh:
+
+            <br>
+
+            F hitung = 15,32
+
+            <br>
+
+            F tabel = 5,14
+
+            <br><br>
+
+            Karena 15,32 > 5,14
+
+            <br><br>
+
+             Tolak H₀
+
+        </div>
+    </div>

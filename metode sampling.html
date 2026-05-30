@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Distribusi Sampling</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    padding:25px;
+    overflow-y:auto;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.active{
+    background:#2563eb;
+    color:white !important;
+}
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    padding:40px;
+    border-radius:25px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.section{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#dbeafe;
+    line-height:1.8;
+}
+
+.info-box{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+.formula{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    font-size:22px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.example{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    margin-top:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+hr{
+    border:1px solid #475569;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100px;
+}
+
+.content{
+    margin-left:100px;
+}
+
+.logo{
+    font-size:18px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">Ical Math</div>
+
+    <div class="menu">
+      <a href="sejarah statistika.html">Sejarah Statistika</a>
+      <a href="index.html">Dashboard</a>
+      <a href="metode sampling.html">Distribusi Sampling</a>
+      <a href="pendugaan parameter.html">Pendugaan Parameter</a>
+      <a href="pengujian hipotesis.html">Pengujian Hipotesis</a>
+      <a href="anova.html">Anova</a>
+      <a href="kisi kisi.html">Kisi Kisi 2EB12-2EB14</a>
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+    <div class="hero">
+        <h1>Distribusi Sampling</h1>
+        <p>
+            Distribusi Sampling adalah distribusi probabilitas yang terbentuk dari
+            statistik sampel yang diambil berulang kali dari suatu populasi.
+            Materi ini digunakan dalam statistika inferensial untuk memperkirakan
+            karakteristik populasi berdasarkan data sampel.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>1. Pengertian Distribusi Sampling</h2>
+
+        <p>
+            Distribusi sampling merupakan distribusi yang diperoleh dari statistik
+            sampel seperti rata-rata, proporsi, atau selisih rata-rata yang diambil
+            secara berulang dari suatu populasi.
+        </p>
+
+        <div class="info-box">
+            Distribusi sampling membantu peneliti melakukan estimasi dan pengujian
+            hipotesis tanpa harus mengamati seluruh anggota populasi.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Distribusi Sampling Rata-Rata</h2>
+
+        <p>
+            Distribusi sampling rata-rata adalah distribusi yang terbentuk dari
+            rata-rata berbagai sampel yang diambil dari populasi yang sama.
+        </p>
+
+        <div class="formula">
+            μx̄ = μ
+        </div>
+
+        <div class="formula">
+            σx̄ = σ / √n
+        </div>
+
+        <div class="example">
+            <strong>Contoh Soal</strong><br><br>
+
+            Diketahui:
+            <br>
+            μ = 70
+            <br>
+            σ = 12
+            <br>
+            n = 36
+
+            <br><br>
+
+            Hitung standar error!
+
+            <br><br>
+
+            σx̄ = 12 / √36
+
+            <br>
+
+            σx̄ = 12 / 6
+
+            <br>
+
+            σx̄ = 2
+
+            <br><br>
+
+             <strong>Jawaban: Standar Error = 2</strong>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Distribusi Sampling Proporsi</h2>
+
+        <p>
+            Digunakan ketika data berbentuk proporsi atau persentase.
+        </p>
+
+        <div class="formula">
+            σp̂ = √[ p(1-p) / n ]
+        </div>
+
+        <div class="example">
+            <strong>Contoh Soal</strong><br><br>
+
+            p = 0,8
+            <br>
+            n = 100
+
+            <br><br>
+
+            σp̂ = √[(0,8 × 0,2) / 100]
+
+            <br>
+
+            σp̂ = √0,0016
+
+            <br>
+
+            σp̂ = 0,04
+
+            <br><br>
+
+             <strong>Jawaban: 0,04</strong>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Teorema Limit Pusat (Central Limit Theorem)</h2>
+
+        <p>
+            Teorema Limit Pusat menyatakan bahwa jika ukuran sampel cukup besar
+            (umumnya n ≥ 30), maka distribusi sampling rata-rata akan mendekati
+            distribusi normal walaupun populasi asalnya tidak berdistribusi normal.
+        </p>
+
+        <div class="info-box">
+            Semakin besar ukuran sampel, semakin mendekati distribusi normal dan
+            semakin baik estimasi yang dihasilkan.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Distribusi Sampling Selisih Dua Rata-Rata</h2>
+
+        <p>
+            Digunakan untuk membandingkan rata-rata dua kelompok atau populasi.
+        </p>
+
+        <div class="formula">
+            μ(x̄₁ − x̄₂) = μ₁ − μ₂
+        </div>
+
+        <div class="example">
+            <strong>Contoh Soal</strong><br><br>
+
+            Rata-rata kelas A = 80
+            <br>
+            Rata-rata kelas B = 75
+
+            <br><br>
+
+            Selisih = 80 − 75
+
+            <br>
+
+            Selisih = 5
+
+            <br><br>
+
+             <strong>Jawaban: 5</strong>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Latihan Mandiri</h2>
+
+        <div class="example">
+
+            <strong>Soal 1</strong><br>
+            Diketahui μ = 65, σ = 15, dan n = 25.
+            Hitung standar errornya.
+
+            <hr>
+
+            <strong>Soal 2</strong><br>
+            Diketahui p = 0,7 dan n = 100.
+            Hitung standar error proporsinya.
+
+            <hr>
+
+            <strong>Soal 3</strong><br>
+            Jelaskan isi Teorema Limit Pusat.
+
+            <hr>
+
+            <strong>Soal 4</strong><br>
+            Rata-rata kelompok A = 78 dan kelompok B = 72.
+            Hitung selisih rata-ratanya.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Kunci Jawaban</h2>
+
+        <div class="example">
+
+            <strong>1.</strong>
+            σx̄ = 15 / √25 = 15 / 5 = 3
+
+            <br><br>
+
+            <strong>2.</strong>
+            σp̂ = √[(0,7 × 0,3) / 100]
+
+            <br>
+            = √0,0021
+
+            <br>
+            ≈ 0,046
+
+            <br><br>
+
+            <strong>3.</strong>
+            Jika ukuran sampel cukup besar, distribusi sampling akan
+            mendekati distribusi normal.
+
+            <br><br>
+
+            <strong>4.</strong>
+
+            78 − 72 = 6
+
+            <br>
+
+            Jawaban = 6
+        </div>
+    </div>
+
+    <a href="index.html" class="btn">
+        ← Kembali ke Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

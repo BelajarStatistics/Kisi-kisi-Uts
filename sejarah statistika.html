@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sejarah Statistika</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    padding:25px;
+    overflow-y:auto;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1e293b;
+}
+
+.active{
+    background:#2563eb;
+    color:white !important;
+}
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    padding:40px;
+    border-radius:25px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.section{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#dbeafe;
+    line-height:1.9;
+}
+
+.timeline{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.person{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+.example{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+hr{
+    border:1px solid #475569;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100px;
+}
+
+.content{
+    margin-left:100px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">Ical Math</div>
+
+    <div class="menu">
+      <a href="sejarah statistika.html">Sejarah Statistika</a>
+      <a href="index.html">Dashboard</a>
+      <a href="metode sampling.html">Distribusi Sampling</a>
+      <a href="pendugaan parameter.html">Pendugaan Parameter</a>
+      <a href="pengujian hipotesis.html">Pengujian Hipotesis</a>
+      <a href="anova.html">Anova</a>
+      <a href="kisi kisi.html">Kisi Kisi 2EB12-2EB14</a>
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+    <div class="hero">
+        <h1>Sejarah Statistika</h1>
+        <p>
+            Statistika berkembang selama ribuan tahun dari pencatatan sederhana
+            jumlah penduduk hingga menjadi ilmu modern yang digunakan dalam
+            penelitian, bisnis, kecerdasan buatan (AI), dan ilmu data (Data Science).
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>1. Pengertian Statistika</h2>
+
+        <p>
+            Statistika adalah ilmu yang mempelajari cara mengumpulkan,
+            mengolah, menganalisis, menyajikan, dan menginterpretasikan data
+            untuk membantu pengambilan keputusan.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>2. Awal Mula Statistika (3000 SM)</h2>
+
+        <div class="timeline">
+            <strong>Mesir Kuno dan Babilonia</strong><br><br>
+
+            Pemerintah melakukan pencatatan jumlah penduduk,
+            hasil panen, pajak, dan jumlah ternak untuk keperluan
+            administrasi negara.
+        </div>
+
+        <div class="timeline">
+            <strong>Tiongkok Kuno</strong><br><br>
+
+            Kaisar melakukan sensus penduduk untuk mengetahui
+            jumlah rakyat dan kekuatan militer.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Perkembangan di Era Yunani dan Romawi</h2>
+
+        <div class="timeline">
+            Bangsa Romawi menggunakan sensus untuk menghitung
+            jumlah warga negara, menentukan pajak, dan kebutuhan militer.
+
+            <br><br>
+
+            Kata "Statistics" berasal dari bahasa Latin
+            <strong>Status</strong> yang berarti negara.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Statistika pada Abad Pertengahan</h2>
+
+        <p>
+            Pada masa ini berbagai kerajaan di Eropa mulai melakukan
+            pencatatan kelahiran, kematian, perdagangan, dan pajak.
+            Data tersebut menjadi dasar perkembangan statistika modern.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>5. Kelahiran Statistika Modern (1600-1800)</h2>
+
+        <div class="person">
+            <strong>John Graunt (1620-1674)</strong><br><br>
+
+            Menganalisis data kematian di London dan dianggap sebagai
+            pelopor statistika modern.
+        </div>
+
+        <div class="person">
+            <strong>Blaise Pascal (1623-1662)</strong><br><br>
+
+            Mengembangkan teori probabilitas bersama Pierre de Fermat.
+        </div>
+
+        <div class="person">
+            <strong>Pierre de Fermat (1607-1665)</strong><br><br>
+
+            Meletakkan dasar teori peluang yang menjadi fondasi statistika.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Perkembangan Abad ke-19</h2>
+
+        <div class="person">
+            <strong>Carl Friedrich Gauss</strong><br><br>
+
+            Mengembangkan Distribusi Normal (Kurva Normal/Gaussian).
+        </div>
+
+        <div class="person">
+            <strong>Adolphe Quetelet</strong><br><br>
+
+            Memperkenalkan konsep "Average Man" dan menerapkan
+            statistika dalam ilmu sosial.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Revolusi Statistika Abad ke-20</h2>
+
+        <div class="person">
+            <strong>Karl Pearson</strong><br><br>
+
+            Mengembangkan koefisien korelasi dan uji Chi-Square.
+        </div>
+
+        <div class="person">
+            <strong>Ronald A. Fisher</strong><br><br>
+
+            Mengembangkan ANOVA, desain eksperimen,
+            dan metode statistik modern.
+        </div>
+
+        <div class="person">
+            <strong>William Gosset (Student)</strong><br><br>
+
+            Mengembangkan distribusi t-Student.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>8. Statistika di Era Komputer</h2>
+
+        <p>
+            Pada tahun 1950-an hingga 1990-an,
+            komputer mulai digunakan untuk mengolah data dalam jumlah besar.
+
+            <br><br>
+
+            Software statistik seperti SPSS, SAS, Minitab,
+            dan Microsoft Excel mulai digunakan oleh peneliti dan perusahaan.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>9. Statistika di Era Modern</h2>
+
+        <p>
+            Saat ini statistika menjadi dasar bagi berbagai bidang seperti:
+        </p>
+
+        <div class="timeline">
+             Data Science<br>
+             Artificial Intelligence (AI)<br>
+             Ekonomi dan Bisnis<br>
+             Kesehatan<br>
+             Pemerintahan<br>
+             Teknologi Digital
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>10. Timeline Singkat Perkembangan Statistika</h2>
+
+        <div class="timeline">
+            3000 SM = Pencatatan penduduk Mesir dan Babilonia
+            <br><br>
+
+            500 SM = Sensus di Tiongkok dan Romawi
+            <br><br>
+
+            1662 = John Graunt mempelopori statistika modern
+            <br><br>
+
+            1654 = Pascal dan Fermat mengembangkan probabilitas
+            <br><br>
+
+            1800-an = Gauss mengembangkan distribusi normal
+            <br><br>
+
+            1900-an = Fisher dan Pearson mengembangkan statistika modern
+            <br><br>
+
+            2000-sekarang = Era Big Data, AI, dan Data Science
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>11. Latihan Mandiri</h2>
+
+        <div class="example">
+
+            <strong>Soal 1</strong><br>
+            Siapakah yang dianggap sebagai pelopor statistika modern?
+
+            <hr>
+
+            <strong>Soal 2</strong><br>
+            Siapa yang mengembangkan teori probabilitas?
+
+            <hr>
+
+            <strong>Soal 3</strong><br>
+            Apa kontribusi Karl Pearson dalam statistika?
+
+            <hr>
+
+            <strong>Soal 4</strong><br>
+            Mengapa statistika penting dalam era AI dan Data Science?
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>12. Kunci Jawaban</h2>
+
+        <div class="example">
+
+            <strong>1.</strong> John Graunt
+
+            <hr>
+
+            <strong>2.</strong> Blaise Pascal dan Pierre de Fermat
+
+            <hr>
+
+            <strong>3.</strong> Mengembangkan korelasi dan uji Chi-Square
+
+            <hr>
+
+            <strong>4.</strong> Karena statistika digunakan untuk
+            mengolah, menganalisis, dan menarik kesimpulan dari data.
+
+        </div>
+    </div>
+
+    <a href="index.html" class="btn">
+        ← Kembali ke Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

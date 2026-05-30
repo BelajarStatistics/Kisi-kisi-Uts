@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendugaan Parameter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    padding:25px;
+    overflow-y:auto;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.active{
+    background:#2563eb;
+    color:white !important;
+}
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    padding:40px;
+    border-radius:25px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.section{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#dbeafe;
+    line-height:1.8;
+}
+
+.info-box{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+.formula{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    font-size:22px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.example{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    margin-top:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+hr{
+    border:1px solid #475569;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100px;
+}
+
+.content{
+    margin-left:100px;
+}
+
+.logo{
+    font-size:18px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">Ical Math</div>
+
+    <div class="menu">
+      <a href="sejarah statistika.html">Sejarah Statistika</a>
+      <a href="index.html">Dashboard</a>
+      <a href="metode sampling.html">Distribusi Sampling</a>
+      <a href="pendugaan parameter.html">Pendugaan Parameter</a>
+      <a href="pengujian hipotesis.html">Pengujian Hipotesis</a>
+      <a href="anova.html">Anova</a>
+      <a href="kisi kisi.html">Kisi Kisi 2EB12-2EB14</a>
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+    <div class="hero">
+        <h1>Pendugaan Parameter</h1>
+        <p>
+            Pendugaan parameter adalah proses memperkirakan nilai parameter
+            populasi berdasarkan informasi yang diperoleh dari sampel.
+            Materi ini merupakan bagian penting dalam statistika inferensial.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>1. Pengertian Pendugaan Parameter</h2>
+
+        <p>
+            Dalam praktiknya, meneliti seluruh populasi sering kali sulit dilakukan.
+            Oleh karena itu digunakan data sampel untuk memperkirakan nilai
+            parameter populasi seperti rata-rata, proporsi, atau varians.
+        </p>
+
+        <div class="info-box">
+            <strong>Parameter</strong> adalah ukuran yang menggambarkan populasi.<br>
+            <strong>Estimator</strong> adalah statistik sampel yang digunakan untuk
+            menduga parameter populasi.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Jenis Pendugaan Parameter</h2>
+
+        <div class="info-box">
+            <strong>Pendugaan Titik</strong><br>
+            Menggunakan satu nilai statistik sampel untuk memperkirakan
+            parameter populasi.
+        </div>
+
+        <div class="info-box">
+            <strong>Pendugaan Interval</strong><br>
+            Menggunakan rentang nilai tertentu yang diperkirakan memuat
+            parameter populasi.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Pendugaan Titik Rata-Rata</h2>
+
+        <p>
+            Rata-rata sampel digunakan sebagai penduga rata-rata populasi.
+        </p>
+
+        <div class="formula">
+            μ̂ = x̄
+        </div>
+
+        <div class="example">
+
+            <strong>Contoh Soal</strong><br><br>
+
+            Sebuah sampel berisi 50 mahasiswa memiliki rata-rata
+            tinggi badan 168 cm.
+
+            <br><br>
+
+            Tentukan dugaan rata-rata tinggi badan seluruh mahasiswa.
+
+            <br><br>
+
+            <strong>Penyelesaian:</strong><br>
+
+            μ̂ = x̄
+
+            <br>
+
+            μ̂ = 168
+
+            <br><br>
+
+             <strong>Jawaban: 168 cm</strong>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Pendugaan Proporsi</h2>
+
+        <p>
+            Proporsi sampel digunakan untuk memperkirakan proporsi populasi.
+        </p>
+
+        <div class="formula">
+            p̂ = x / n
+        </div>
+
+        <div class="example">
+
+            <strong>Contoh Soal</strong><br><br>
+
+            Dari 200 siswa yang disurvei,
+            150 siswa menyukai matematika.
+
+            <br><br>
+
+            Hitung dugaan proporsinya.
+
+            <br><br>
+
+            p̂ = 150 / 200
+
+            <br>
+
+            p̂ = 0,75
+
+            <br>
+
+            p̂ = 75%
+
+            <br><br>
+
+             <strong>Jawaban: 75%</strong>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Pendugaan Interval (Interval Kepercayaan)</h2>
+
+        <p>
+            Pendugaan interval memberikan rentang nilai yang diperkirakan
+            mengandung parameter populasi dengan tingkat kepercayaan tertentu.
+        </p>
+
+        <div class="formula">
+            x̄ ± 1,96 (σ / √n)
+        </div>
+
+        <div class="info-box">
+            Rumus di atas digunakan untuk Interval Kepercayaan 95%.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Contoh Soal Interval Kepercayaan</h2>
+
+        <div class="example">
+
+            <strong>Diketahui:</strong><br>
+
+            x̄ = 70<br>
+            σ = 10<br>
+            n = 100
+
+            <br><br>
+
+            <strong>Langkah 1</strong><br>
+
+            SE = 10 / √100
+
+            <br>
+
+            SE = 1
+
+            <br><br>
+
+            <strong>Langkah 2</strong><br>
+
+            Margin Error = 1,96 × 1
+
+            <br>
+
+            = 1,96
+
+            <br><br>
+
+            <strong>Langkah 3</strong><br>
+
+            70 ± 1,96
+
+            <br>
+
+            Batas bawah = 68,04
+
+            <br>
+
+            Batas atas = 71,96
+
+            <br><br>
+
+             <strong>Interval Kepercayaan = (68,04 ; 71,96)</strong>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Latihan Mandiri</h2>
+
+        <div class="example">
+
+            <strong>Soal 1</strong><br>
+
+            Sampel 40 siswa memiliki rata-rata nilai 82.
+
+            Tentukan dugaan rata-rata populasi.
+
+            <hr>
+
+            <strong>Soal 2</strong><br>
+
+            Dari 300 responden,
+            210 memilih produk A.
+
+            Hitung dugaan proporsinya.
+
+            <hr>
+
+            <strong>Soal 3</strong><br>
+
+            Diketahui:
+
+            <br>
+
+            x̄ = 75
+
+            <br>
+
+            σ = 12
+
+            <br>
+
+            n = 144
+
+            <br><br>
+
+            Hitung interval kepercayaan 95%.
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>8. Kunci Jawaban</h2>
+
+        <div class="example">
+
+            <strong>Soal 1</strong><br>
+
+            μ̂ = 82
+
+            <br><br>
+
+             Jawaban: 82
+
+            <hr>
+
+            <strong>Soal 2</strong><br>
+
+            p̂ = 210 / 300
+
+            <br>
+
+            p̂ = 0,7
+
+            <br>
+
+            p̂ = 70%
+
+            <br><br>
+
+             Jawaban: 70%
+
+            <hr>
+
+            <strong>Soal 3</strong><br>
+
+            SE = 12 / √144
+
+            <br>
+
+            SE = 1
+
+            <br>
+
+            Margin Error = 1,96
+
+            <br>
+
+            75 ± 1,96
+
+            <br>
+
+            (73,04 ; 76,96)
+
+            <br><br>
+
+             Jawaban: (73,04 ; 76,96)
+
+        </div>
+    </div>
+
+    <a href="index.html" class="btn">
+        ← Kembali ke Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

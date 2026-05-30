@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengujian Hipotesis 1 Arah & 2 Arah</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    padding:25px;
+    overflow-y:auto;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.active{
+    background:#2563eb;
+    color:white !important;
+}
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    padding:40px;
+    border-radius:25px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.section{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#dbeafe;
+    line-height:1.8;
+}
+
+.info-box{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+.formula{
+    background:#0f172a;
+    border-left:5px solid #38bdf8;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    font-size:22px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.example{
+    background:#334155;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    margin-top:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+hr{
+    border:1px solid #475569;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100px;
+}
+
+.content{
+    margin-left:100px;
+}
+
+.logo{
+    font-size:18px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">Ical Math</div>
+
+    <div class="menu">
+      <a href="sejarah statistika.html">Sejarah Statistika</a>
+      <a href="index.html">Dashboard</a>
+      <a href="metode sampling.html">Distribusi Sampling</a>
+      <a href="pendugaan parameter.html">Pendugaan Parameter</a>
+      <a href="pengujian hipotesis.html">Pengujian Hipotesis</a>
+      <a href="anova.html">Anova</a>
+      <a href="kisi kisi.html">Kisi Kisi 2EB12-2EB14</a>
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Pengujian Hipotesis</h1>
+        <p>
+            Pengujian hipotesis adalah prosedur statistika yang digunakan
+            untuk menentukan apakah suatu pernyataan tentang populasi dapat
+            diterima atau ditolak berdasarkan data sampel.
+            Materi ini mencakup pengujian hipotesis satu arah dan dua arah.
+        </p>
+    </div>
+
+    <!-- 1 -->
+    <div class="section">
+        <h2>1. Pengertian Pengujian Hipotesis</h2>
+
+        <p>
+            Pengujian hipotesis merupakan proses pengambilan keputusan
+            berdasarkan data sampel untuk menilai kebenaran suatu dugaan
+            mengenai parameter populasi.
+        </p>
+
+        <div class="info-box">
+            Pengujian hipotesis membantu peneliti menentukan apakah
+            hasil penelitian terjadi karena kebetulan atau benar-benar
+            menunjukkan perbedaan yang signifikan.
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="section">
+        <h2>2. Hipotesis Nol dan Hipotesis Alternatif</h2>
+
+        <div class="info-box">
+            <strong>H₀ (Hipotesis Nol)</strong><br>
+            Menyatakan tidak ada perbedaan atau pengaruh yang signifikan.
+        </div>
+
+        <div class="info-box">
+            <strong>H₁ (Hipotesis Alternatif)</strong><br>
+            Menyatakan adanya perbedaan atau pengaruh yang signifikan.
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="section">
+        <h2>3. Langkah-Langkah Pengujian Hipotesis</h2>
+
+        <div class="info-box">
+            1. Menentukan H₀ dan H₁<br>
+            2. Menentukan taraf signifikansi (α)<br>
+            3. Menghitung statistik uji<br>
+            4. Menentukan daerah kritis<br>
+            5. Mengambil keputusan<br>
+            6. Menarik kesimpulan
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="section">
+        <h2>4. Pengujian Hipotesis Satu Arah</h2>
+
+        <p>
+            Uji satu arah digunakan jika peneliti memiliki dugaan bahwa
+            parameter populasi lebih besar atau lebih kecil dari nilai tertentu.
+        </p>
+    </div>
+
+    <!-- 4.1 -->
+    <div class="section">
+        <h2>4.1 Uji Pihak Kanan</h2>
+
+        <div class="formula">
+            H₀ : μ ≤ μ₀
+        </div>
+
+        <div class="formula">
+            H₁ : μ > μ₀
+        </div>
+
+        <div class="info-box">
+            Digunakan ketika peneliti menduga rata-rata populasi lebih besar
+            dari nilai yang diuji.
+        </div>
+    </div>
+
+    <!-- 4.2 -->
+    <div class="section">
+        <h2>4.2 Uji Pihak Kiri</h2>
+
+        <div class="formula">
+            H₀ : μ ≥ μ₀
+        </div>
+
+        <div class="formula">
+            H₁ : μ < μ₀
+        </div>
+
+        <div class="info-box">
+            Digunakan ketika peneliti menduga rata-rata populasi lebih kecil
+            dari nilai yang diuji.
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="section">
+        <h2>5. Pengujian Hipotesis Dua Arah</h2>
+
+        <div class="formula">
+            H₀ : μ = μ₀
+        </div>
+
+        <div class="formula">
+            H₁ : μ ≠ μ₀
+        </div>
+
+        <p style="margin-top:15px;">
+            Digunakan apabila peneliti hanya ingin mengetahui apakah
+            terdapat perbedaan tanpa memperhatikan arah perbedaannya.
+        </p>
+    </div>
+
+    <!-- 6 -->
+    <div class="section">
+        <h2>6. Statistik Uji Z</h2>
+
+        <div class="formula">
+            Z = (x̄ − μ₀) / (σ / √n)
+        </div>
+
+        <div class="info-box">
+            Rumus ini digunakan ketika simpangan baku populasi diketahui
+            dan ukuran sampel cukup besar.
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="section">
+        <h2>7. Contoh Soal Uji Satu Arah</h2>
+
+        <div class="example">
+
+            <strong>Diketahui:</strong><br><br>
+
+            μ₀ = 70<br>
+            x̄ = 74<br>
+            σ = 8<br>
+            n = 64
+
+            <br><br>
+
+            H₀ : μ ≤ 70<br>
+            H₁ : μ > 70
+
+            <br><br>
+
+            Z = (74 − 70) / (8 / √64)
+
+            <br>
+
+            Z = 4 / 1
+
+            <br>
+
+            Z = 4
+
+            <br><br>
+
+            Nilai kritis α = 5% adalah 1,645
+
+            <br><br>
+
+            Karena 4 > 1,645
+
+            <br><br>
+
+             <strong>Tolak H₀</strong>
+
+            <br>
+
+            Kesimpulan:
+            Rata-rata populasi lebih besar dari 70.
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="section">
+        <h2>8. Contoh Soal Uji Dua Arah</h2>
+
+        <div class="example">
+
+            <strong>Diketahui:</strong><br><br>
+
+            μ₀ = 50<br>
+            x̄ = 54<br>
+            σ = 10<br>
+            n = 100
+
+            <br><br>
+
+            H₀ : μ = 50<br>
+            H₁ : μ ≠ 50
+
+            <br><br>
+
+            Z = (54 − 50) / (10 / √100)
+
+            <br>
+
+            Z = 4 / 1
+
+            <br>
+
+            Z = 4
+
+            <br><br>
+
+            Nilai kritis α = 5% adalah ±1,96
+
+            <br><br>
+
+            Karena |4| > 1,96
+
+            <br><br>
+
+             <strong>Tolak H₀</strong>
+
+            <br>
+
+            Kesimpulan:
+            Terdapat perbedaan yang signifikan dari nilai 50.
+        </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="section">
+        <h2>9. Kesalahan Tipe I dan Tipe II</h2>
+
+        <div class="info-box">
+            <strong>Kesalahan Tipe I (α)</strong><br>
+            Menolak H₀ padahal H₀ benar.
+        </div>
+
+        <div class="info-box">
+            <strong>Kesalahan Tipe II (β)</strong><br>
+            Menerima H₀ padahal H₀ salah.
+        </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="section">
+        <h2>10. Latihan Mandiri</h2>
+
+        <div class="example">
+
+            <strong>Soal 1</strong><br>
+            Tuliskan H₀ dan H₁ untuk uji pihak kanan.
+
+            <hr>
+
+            <strong>Soal 2</strong><br>
+            Tuliskan H₀ dan H₁ untuk uji dua arah.
+
+            <hr>
+
+            <strong>Soal 3</strong><br>
+            Jelaskan perbedaan uji satu arah dan uji dua arah.
+
+            <hr>
+
+            <strong>Soal 4</strong><br>
+            Apa yang dimaksud dengan kesalahan tipe I?
+
+        </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="section">
+        <h2>11. Kunci Jawaban</h2>
+
+        <div class="example">
+
+            <strong>1.</strong><br>
+            H₀ : μ ≤ μ₀<br>
+            H₁ : μ > μ₀
+
+            <hr>
+
+            <strong>2.</strong><br>
+            H₀ : μ = μ₀<br>
+            H₁ : μ ≠ μ₀
+
+            <hr>
+
+            <strong>3.</strong><br>
+            Uji satu arah memperhatikan arah perbedaan
+            (lebih besar atau lebih kecil),
+            sedangkan uji dua arah hanya melihat ada atau
+            tidaknya perbedaan.
+
+            <hr>
+
+            <strong>4.</strong><br>
+            Menolak H₀ padahal H₀ benar.
+
+        </div>
+    </div>
+
+    <a href="index.html" class="btn">
+        ← Kembali ke Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>
